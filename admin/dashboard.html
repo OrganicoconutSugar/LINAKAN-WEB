@@ -192,7 +192,7 @@
       <!-- Status Overview -->
       <div class="stats-grid">
         <div class="chart-card">
-          <div class="section-title" style="margin-bottom: var(--space-2xl)">
+          <div class="u-32 section-title" >
             Distribusi Status Listing
           </div>
           <div id="status-breakdown">
@@ -201,7 +201,7 @@
         </div>
 
         <div class="chart-card">
-          <div class="section-title" style="margin-bottom: var(--space-2xl)">
+          <div class="u-32 section-title" >
             Kategori Limbah Teratas
           </div>
           <div id="category-breakdown">
@@ -247,7 +247,7 @@
       </div>
 
       <!-- Transactions Table -->
-      <div style="margin-top: var(--space-3xl)">
+      <div class="u-52">
         <div class="section-header" id="transactions">
           <h2 class="section-title">Transaksi Terbaru</h2>
           <button class="btn btn-outline btn-sm" onclick="exportTransactionsCSV()">Export Transaksi CSV</button>
@@ -337,17 +337,17 @@
         };
 
         const statusHTML = `
-        <div style="display: flex; flex-direction: column; gap: var(--space-lg);">
+        <div class="u-53">
           ${Object.entries(statusCounts)
             .map(
               ([status, count]) => `
             <div>
-              <div style="display: flex; justify-content: space-between; margin-bottom: var(--space-sm);">
-                <span style="text-transform: capitalize;">${status}</span>
+              <div class="u-28">
+                <span class="u-54">${status}</span>
                 <strong>${count}</strong>
               </div>
-              <div style="background: var(--color-light-gray); height: 8px; border-radius: 4px; overflow: hidden;">
-                <div style="background: var(--color-primary); height: 100%; width: ${(count / allListings.length) * 100 || 0}%;"></div>
+              <div class="u-55">
+                <div class="u-56"></div>
               </div>
             </div>
           `,
@@ -364,17 +364,17 @@
         });
 
         const categoryHTML = `
-        <div style="display: flex; flex-direction: column; gap: var(--space-lg);">
+        <div class="u-53">
           ${Object.entries(categoryCounts)
             .map(
               ([category, count]) => `
             <div>
-              <div style="display: flex; justify-content: space-between; margin-bottom: var(--space-sm);">
+              <div class="u-28">
                 <span>${DataManager.WASTE_CATEGORIES[category]?.name || category}</span>
                 <strong>${count}</strong>
               </div>
-              <div style="background: var(--color-light-gray); height: 8px; border-radius: 4px; overflow: hidden;">
-                <div style="background: var(--color-secondary); height: 100%; width: ${(count / allListings.length) * 100 || 0}%;"></div>
+              <div class="u-55">
+                <div class="u-57"></div>
               </div>
             </div>
           `,
@@ -397,7 +397,7 @@
 
         if (listings.length === 0) {
           tbody.innerHTML =
-            '<tr><td colspan="7" style="text-align: center; padding: var(--space-2xl);">Belum ada listing</td></tr>';
+            '<tr><td colspan="7" class="u-58">Belum ada listing</td></tr>';
           return;
         }
 
@@ -431,7 +431,7 @@
 
         if (transactions.length === 0) {
           tbody.innerHTML =
-            '<tr><td colspan="8" style="text-align: center; padding: var(--space-2xl);">Belum ada transaksi</td></tr>';
+            '<tr><td colspan="8" class="u-58">Belum ada transaksi</td></tr>';
           return;
         }
 

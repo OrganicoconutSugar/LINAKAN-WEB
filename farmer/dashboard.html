@@ -313,7 +313,7 @@
     <!-- Main Content -->
     <div class="container mt-3xl mb-3xl">
       <!-- Welcome -->
-      <div style="margin-bottom: var(--space-2xl)">
+      <div class="u-32">
         <div class="eyebrow">Rekomendasi pakan lokal</div>
         <h1>Dashboard Peternak</h1>
         <p class="page-kicker" id="farmer-name">Memuat data...</p>
@@ -373,11 +373,7 @@
             <div class="stat-label">Saldo Dompet</div>
           </div>
           <div class="stat-item">
-            <button
-              class="btn btn-primary"
-              style="width: 100%"
-              onclick="window.location.href = 'wallet.html'"
-            >
+            <button class="u-46 btn btn-primary" onclick="window.location.href = 'wallet.html'" >
               Top Up Dompet
             </button>
           </div>
@@ -457,7 +453,7 @@
 
         if (instant.length === 0) {
           document.getElementById("instant-matches-container").innerHTML = `
-          <div class="alert alert-info" style="margin-bottom: var(--space-2xl);">
+          <div class="u-32 alert alert-info" >
             Belum ada limbah yang sempurna cocok untuk Anda saat ini. Jangan khawatir, kami terus mencari!
           </div>
         `;
@@ -519,7 +515,7 @@
             <div class="match-card-image waste-visual" aria-label="Ilustrasi limbah makanan">L</div>
             <div class="match-card-info">
               <div>
-                <h3 style="margin: 0 0 var(--space-lg) 0; color: var(--color-text-dark);">${listing.wasteName}</h3>
+                <h3 class="u-47">${listing.wasteName}</h3>
                 <div class="waste-details">
                   <div class="detail-item">
                     <span class="detail-label">Kategori</span>

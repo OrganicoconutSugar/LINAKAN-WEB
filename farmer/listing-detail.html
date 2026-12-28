@@ -291,15 +291,10 @@
           <div class="detail-image waste-visual" id="listing-image">LINAKAN</div>
 
           <!-- Instant Match Banner -->
-          <div id="instant-match-banner" style="display: none">
+          <div id="instant-match-banner" class="u-16">
             <div class="instant-match-banner">
               <div class="instant-match-text">Instant Match!</div>
-              <div
-                style="
-                  font-size: var(--font-size-sm);
-                  margin-top: var(--space-sm);
-                "
-              >
+              <div class="u-33">
                 Limbah ini sangat cocok untuk kebutuhan pakan yang Anda pilih.
               </div>
             </div>
@@ -307,7 +302,7 @@
 
           <!-- Listing Info -->
           <div class="detail-section">
-            <h1 id="listing-name" style="margin: 0 0 var(--space-lg) 0">
+            <h1 id="listing-name" class="u-34">
               Memuat...
             </h1>
 
@@ -330,18 +325,14 @@
               </div>
             </div>
 
-            <div class="info-item" style="margin-top: var(--space-lg)">
+            <div class="u-4 info-item" >
               <span class="info-label">Catatan</span>
               <span class="info-value" id="listing-notes">-</span>
             </div>
           </div>
 
           <!-- Compatibility -->
-          <div
-            class="detail-section"
-            id="compatibility-section"
-            style="display: none"
-          >
+          <div class="u-16 detail-section" id="compatibility-section" >
             <div class="section-title">Kompatibilitas Dengan Ternak Anda</div>
             <div id="compatibility-content"></div>
           </div>
@@ -353,7 +344,7 @@
               <span class="info-label">Alamat</span>
               <span class="info-value" id="listing-address">-</span>
             </div>
-            <div class="map-mock" style="margin-top: var(--space-lg)">
+            <div class="u-4 map-mock" >
               <span>Mock peta area pickup. Belum terhubung API peta.</span>
             </div>
           </div>
@@ -365,11 +356,7 @@
               <span class="info-label">Layak Tayang Hingga</span>
               <span class="info-value" id="expiry-date">-</span>
             </div>
-            <div
-              id="expiry-warning"
-              class="shelf-life-warning"
-              style="display: none"
-            ></div>
+            <div id="expiry-warning" class="u-16 shelf-life-warning" ></div>
           </div>
 
           <!-- Seller Info -->
@@ -386,20 +373,11 @@
                   </div>
                 </div>
               </div>
-              <div
-                style="
-                  font-size: var(--font-size-sm);
-                  color: var(--color-text-muted);
-                "
-              >
+              <div class="u-2">
                 <div>Lokasi: <span id="seller-location">-</span></div>
                 <div>Kontak demo: <a href="#" id="seller-phone">-</a></div>
               </div>
-              <button
-                class="btn btn-outline"
-                style="width: 100%; margin-top: var(--space-lg)"
-                onclick="contactSeller()"
-              >
+              <button class="u-35 btn btn-outline" onclick="contactSeller()" >
                 Hubungi Penjual
               </button>
             </div>
@@ -409,7 +387,7 @@
         <!-- Sidebar - Purchase Summary -->
         <div>
           <div class="checkout-summary">
-            <div class="section-title" style="margin-top: 0">
+            <div class="u-36 section-title" >
               Ringkasan Pembelian
             </div>
 
@@ -426,16 +404,12 @@
               <span id="summary-total">-</span>
             </div>
 
-            <div class="info-item" style="margin-top: var(--space-lg)">
+            <div class="u-4 info-item" >
               <span class="info-label">Saldo Dompet Anda</span>
               <span class="info-value" id="wallet-balance">-</span>
             </div>
 
-            <div
-              id="wallet-warning"
-              class="alert alert-error"
-              style="margin-top: var(--space-lg); display: none"
-            >
+            <div id="wallet-warning" class="u-37 alert alert-error" >
               Saldo dompet Anda tidak cukup. Silakan top up terlebih dahulu.
             </div>
 
@@ -458,7 +432,7 @@
 
     <!-- Confirmation Modal -->
     <div class="modal" id="confirmation-modal">
-      <div class="modal-content" style="max-width: 500px">
+      <div class="u-38 modal-content" >
         <div class="modal-header">
           <h2 class="modal-title">Konfirmasi Pembelian</h2>
           <button
@@ -489,63 +463,26 @@
             </div>
           </div>
 
-          <div
-            style="
-              background: var(--color-light-gray);
-              padding: var(--space-lg);
-              border-radius: var(--radius-md);
-              margin-top: var(--space-lg);
-            "
-          >
-            <div
-              style="
-                display: flex;
-                justify-content: space-between;
-                margin-bottom: var(--space-md);
-              "
-            >
+          <div class="u-39">
+            <div class="u-40">
               <span>Subtotal:</span>
               <strong id="confirm-subtotal">-</strong>
             </div>
-            <div
-              style="
-                display: flex;
-                justify-content: space-between;
-                margin-bottom: var(--space-md);
-              "
-            >
+            <div class="u-40">
               <span>Biaya Layanan:</span>
               <strong id="confirm-fee">-</strong>
             </div>
-            <div
-              style="
-                border-top: 1px solid var(--color-border-soft);
-                padding-top: var(--space-md);
-                display: flex;
-                justify-content: space-between;
-              "
-            >
-              <span style="font-weight: var(--font-weight-semibold)"
-                >Total Pembayaran:</span
+            <div class="u-41">
+              <span class="u-1">Total Pembayaran:</span
               >
-              <strong
-                style="
-                  color: var(--color-primary);
-                  font-size: var(--font-size-lg);
-                "
-                id="confirm-total"
-                >-</strong
+              <strong id="confirm-total" class="u-42">-</strong
               >
             </div>
           </div>
 
-          <div style="margin-top: var(--space-lg)">
-            <input
-              type="checkbox"
-              id="agree-checkbox"
-              style="margin-right: var(--space-md)"
-            />
-            <label for="agree-checkbox" style="font-size: var(--font-size-sm)">
+          <div class="u-4">
+            <input type="checkbox" id="agree-checkbox" / class="u-43">
+            <label for="agree-checkbox" class="u-44">
               Saya setuju dengan syarat dan ketentuan LINAKAN
             </label>
           </div>
@@ -665,8 +602,8 @@
           compatSection.style.display = "block";
 
           let reasons = '<div class="compatibility-reasons">';
-          reasons += `<div class="compatibility-meter"><div class="compatibility-fill" style="width: ${matchResult.score}%;">${matchResult.score}%</div></div>`;
-          reasons += '<div style="margin-top: var(--space-lg);">';
+          reasons += `<div class="compatibility-meter"><div class="u-45 compatibility-fill" >${matchResult.score}%</div></div>`;
+          reasons += '<div class="u-4">';
           reasons += `<div class="reason-item"><span class="reason-check">OK</span><span>Kategori limbah sesuai dengan kebutuhan pakan yang dipilih.</span></div>`;
           reasons += `<div class="reason-item"><span class="reason-check">OK</span><span>Jarak: ${matchResult.details.distance} km, masih dalam radius maksimal 15 km.</span></div>`;
           reasons += `<div class="reason-item"><span class="reason-check">OK</span><span>Kapasitas: ${matchResult.details.capacityPercentage}% dari kapasitas mingguan.</span></div>`;

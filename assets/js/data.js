@@ -501,6 +501,10 @@ const DataManager = (() => {
   };
 })();
 
+// Expose via window.LINAKAN.Data for modular access
+window.LINAKAN = window.LINAKAN || {};
+window.LINAKAN.Data = DataManager;
+
 // Initialize data on load
 if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", () => DataManager.initialize());

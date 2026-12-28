@@ -197,7 +197,7 @@
     <!-- Main Content -->
     <div class="container mt-3xl mb-3xl">
       <!-- Welcome Section -->
-      <div style="margin-bottom: var(--space-3xl)">
+      <div class="u-9">
         <div class="eyebrow">Ruang kerja penyuplai</div>
         <h1>Dashboard Penjual</h1>
         <p class="page-kicker" id="seller-name">Memuat data...</p>
@@ -226,7 +226,7 @@
       <!-- Recent Listings -->
       <div class="listings-section">
         <div class="listings-header">
-          <h2 style="margin: 0">Daftar Limbah Terbaru</h2>
+          <h2 class="u-10">Daftar Limbah Terbaru</h2>
           <button
             class="btn btn-primary"
             onclick="window.location.href = 'create-listing.html'"
@@ -242,15 +242,7 @@
     </div>
 
     <!-- Toast Container -->
-    <div
-      id="toast-container"
-      style="
-        position: fixed;
-        bottom: var(--space-2xl);
-        right: var(--space-2xl);
-        z-index: 1000;
-      "
-    ></div>
+    <div id="toast-container" class="u-11"></div>
 
     <style>
       .toast {
@@ -375,7 +367,7 @@
 
         if (listings.length === 0) {
           container.innerHTML = `
-          <div class="empty-state" style="grid-column: 1 / -1;">
+          <div class="u-12 empty-state" >
             <div class="empty-state-icon">📭</div>
             <p>Belum ada limbah yang ditambahkan</p>
             <button class="btn btn-primary mt-lg" onclick="window.location.href='create-listing.html'">
@@ -409,11 +401,11 @@
                 <div>${listing.weight} kg • ${listing.pricePerKg ? "Rp " + listing.pricePerKg.toLocaleString("id-ID") : "Tanyakan"}/kg</div>
               </div>
               <div class="listing-price">Rp ${(listing.finalPrice || listing.totalPrice || 0).toLocaleString("id-ID")}</div>
-              <div class="listing-meta" style="font-size: var(--font-size-xs);">
+              <div class="u-13 listing-meta" >
                 ${
                   expiryInfo.status === "expired"
-                    ? `<span style="color: var(--color-error);">Kadaluarsa</span>`
-                    : `<span style="color: var(--color-success);">${ShelfLifeManager.formatTimeRemaining(expiryInfo.remainingHours)}</span>`
+                    ? `<span class="u-14">Kadaluarsa</span>`
+                    : `<span class="u-15">${ShelfLifeManager.formatTimeRemaining(expiryInfo.remainingHours)}</span>`
                 }
               </div>
               <div class="listing-footer">

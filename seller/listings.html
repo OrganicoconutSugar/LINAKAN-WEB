@@ -356,9 +356,9 @@
         if (listings.length === 0) {
           container.innerHTML = `
           <div class="empty-state">
-            <div class="waste-visual" style="height: 120px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-weight: var(--font-weight-bold); margin-bottom: var(--space-lg);">LINAKAN</div>
+            <div class="u-3 waste-visual" >LINAKAN</div>
             <p>Belum ada limbah yang diposting</p>
-            <button class="btn btn-primary" style="margin-top: var(--space-lg);" onclick="window.location.href='create-listing.html'">
+            <button class="u-4 btn btn-primary" onclick="window.location.href='create-listing.html'">
               Posting Limbah Pertama
             </button>
           </div>
@@ -399,7 +399,7 @@
                 </div>
               </div>
 
-              <div class="detail-item" style="margin-bottom: var(--space-lg);">
+              <div class="u-5 detail-item" >
                 <span class="detail-label">Masa Berlaku</span>
                 <span class="detail-value">${expiryInfo.message}</span>
               </div>

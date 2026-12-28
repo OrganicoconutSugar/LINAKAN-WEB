@@ -210,7 +210,7 @@
       <div class="marketplace-container">
         <!-- Sidebar -->
         <div class="filters-sidebar">
-          <h3 style="margin-top: 0">Filter</h3>
+          <h3 class="u-36">Filter</h3>
 
           <div class="filter-group">
             <label class="filter-label">Kategori</label>
@@ -272,30 +272,13 @@
 
           <div class="filter-group">
             <label class="filter-label">Harga</label>
-            <input
-              type="range"
-              min="0"
-              max="50000"
-              step="1000"
-              onchange="applyFilters()"
-              style="width: 100%"
-            />
-            <div
-              style="
-                font-size: var(--font-size-xs);
-                color: var(--color-text-muted);
-                margin-top: var(--space-md);
-              "
-            >
+            <input type="range" min="0" max="50000" step="1000" onchange="applyFilters()" / class="u-46">
+            <div class="u-48">
               Rp 0 - Rp 50.000/kg
             </div>
           </div>
 
-          <button
-            class="btn btn-outline"
-            style="width: 100%"
-            onclick="resetFilters()"
-          >
+          <button class="u-46 btn btn-outline" onclick="resetFilters()" >
             Reset Filter
           </button>
         </div>
@@ -303,7 +286,7 @@
         <!-- Main Content -->
         <div>
           <div class="section-header">
-            <h2 style="margin: 0; font-size: var(--font-size-xl)">
+            <h2 class="u-49">
               Semua Limbah Tersedia
             </h2>
             <select class="sort-control" onchange="sortListings(this.value)">
@@ -442,7 +425,7 @@
         if (listings.length === 0) {
           container.innerHTML = `
           <div class="empty-state">
-            <div style="font-size: 48px; margin-bottom: var(--space-lg);">🔍</div>
+            <div class="u-8">🔍</div>
             <p>Tidak ada limbah yang sesuai dengan filter Anda</p>
           </div>
         `;

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk — LINAKAN</title>
+  <link rel="stylesheet" href="assets/css/variables.css?v=ui3" />
+  <link rel="stylesheet" href="assets/css/base.css?v=ui3" />
+  <link rel="stylesheet" href="assets/css/components.css?v=ui3" />
+  <link rel="stylesheet" href="assets/css/layout.css?v=ui3" />
+  <link rel="stylesheet" href="assets/css/responsive.css?v=ui3" />
+  <style>
+    :root{
+      --green:#174b38;--green2:#23664a;--ink:#1d342b;--muted:#61736a;--cream:#faf9f4;--pale:#eef2e9;--line:#dfe6dd;--white:#fff;--lime:#d9e5c5
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    button,input,select{font:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    .container{width:min(1180px,calc(100% - 44px));margin:auto}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--green);font-weight:850;font-size:1.2rem;letter-spacing:.08em}
+    .brand-mark{width:28px;height:28px;border-radius:9px 9px 9px 2px;background:var(--green);color:white;display:grid;place-items:center;font-size:17px;transform:rotate(-8deg)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .navlinks{display:flex;align-items:center;gap:30px;font-size:.88rem;color:#43584d}
+    .navlinks a:hover{color:var(--green)}
+    .nav-actions{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:12px 18px;border:1px solid var(--green);border-radius:999px;background:var(--green);color:white;font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s}
+    .btn:hover{background:var(--green2);transform:translateY(-1px)}
+    .btn-outline{background:transparent;color:var(--green)}
+    .btn-outline:hover{background:#e9efe7}
+    .btn-small{padding:9px 16px;font-size:.82rem}
+    .menu-toggle{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 10px;color:var(--green)}
+    .login-wrapper{min-height:calc(100vh - 76px);display:flex;align-items:center;justify-content:center;padding:24px 0}
+    .login-card{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;width:100%;max-width:420px;box-shadow:0 4px 12px #0002}
+    .login-header{padding:32px 24px;text-align:center;border-bottom:1px solid var(--line)}
+    .login-header h1{font-size:clamp(1.8rem,4vw,2.2rem);margin:0 0 8px;color:var(--ink)}
+    .login-header p{color:var(--muted);font-size:.94rem;margin:0}
+    .role-selector{display:flex;gap:12px;padding:24px;justify-content:center;flex-wrap:wrap}
+    .role-btn{flex:1 1 160px;min-width:140px;padding:18px 12px;border:2px solid var(--line);border-radius:16px;background:transparent;color:var(--ink);font-weight:700;font-size:.94rem;cursor:pointer;transition:.2s;display:flex;flex-direction:column;gap:6px;align-items:center}
+    .role-btn.active{border-color:var(--green);background:var(--green);color:white}
+    .role-btn .role-icon{font-size:1.8rem}
+    .role-btn .role-label{font-size:1rem}
+    .role-btn .role-meta{font-size:.75rem;opacity:0.8}
+    .info-box{background:var(--pale);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:0 24px 24px;color:var(--muted);font-size:.88rem}
+    .demo-users{margin:0 24px}
+    .demo-user-card{background:white;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px;cursor:pointer;transition:.2s;display:flex;justify-content:space-between;align-items:center}
+    .demo-user-card:hover{box-shadow:0 4px 10px #0001;transform:translateY(-2px)}
+    .demo-user-info{display:flex;flex-direction:column;gap:2px}
+    .demo-user-name{font-weight:700;color:var(--ink)}
+    .demo-user-meta{font-size:.8rem;color:var(--muted)}
+    .demo-user-arrow{font-size:1.2rem;color:var(--green);opacity:0.7}
+    @media(max-width:650px){
+      .login-card{border-radius:0;width:100%;margin:0}
+      .role-selector{gap:8px}
+      .role-btn{flex:1 1 130px;min-width:120px;padding:16px 10px;font-size:.86rem}
+    }
+  </style>
+</head>
+<body>
+  <header class="container">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="brand" href="index.html" aria-label="LINAKAN Beranda"><span class="brand-mark">✦</span> LINAKAN</a>
+      <div class="nav-actions">
+        <!-- No navlinks needed on login page -->
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="login-wrapper">
+      <div class="login-card">
+        <div class="login-header">
+          <h1>Masuk ke LINAKAN</h1>
+          <p>Pilih peran Anda untuk melanjutkan.</p>
+        </div>
+        <div class="role-selector">
+          <button class="role-btn active" onclick="selectRole('seller')">
+            <span class="role-icon">S</span>
+            <span class="role-label">Penjual</span>
+            <span class="role-meta">IRT, Bakery, UMKM</span>
+          </button>
+          <button class="role-btn" onclick="selectRole('farmer')">
+            <span class="role-icon">P</span>
+            <span class="role-label">Peternak</span>
+            <span class="role-meta">Petani &amp; Peternakan</span>
+          </button>
+        </div>
+        <div class="info-box">
+          Mode demo frontend. Tidak ada autentikasi produksi, pembayaran nyata, atau integrasi logistik.
+        </div>
+        <div id="demo-users" class="demo-users"></div>
+      </div>
+    </div>
+  </main>
+  <script src="assets/js/data.js?v=ui3"></script>
+  <script>
+    let selectedRole = "seller";
+
+    document.addEventListener("DOMContentLoaded", () => {
+      loadDemoUsers();
+    });
+
+    function selectRole(role) {
+      selectedRole = role;
+      document.querySelectorAll(".role-btn").forEach(btn => btn.classList.remove("active"));
+      event.target.closest(".role-btn").classList.add("active");
+      loadDemoUsers();
+    }
+
+    function loadDemoUsers() {
+      const container = document.getElementById("demo-users");
+      if (selectedRole === "seller") {
+        const sellers = DataManager.getAllSellers();
+        container.innerHTML = sellers.map(seller => `
+          <div class="demo-user-card" onclick="loginAsSeller('${seller.id}')">
+            <div class="demo-user-info">
+              <div class="demo-user-name">${seller.name}</div>
+              <div class="demo-user-meta">${seller.type.toUpperCase()} • Saldo: Rp ${seller.walletBalance.toLocaleString("id-ID")}</div>
+            </div>
+            <span aria-hidden="true">&rarr;</span>
+          </div>
+        `).join("");
+      } else {
+        const farmers = DataManager.getAllFarmers();
+        container.innerHTML = farmers.map(farmer => `
+          <div class="demo-user-card" onclick="loginAsFarmer('${farmer.id}')">
+            <div class="demo-user-info">
+              <div class="demo-user-name">${farmer.name}</div>
+              <div class="demo-user-meta">${farmer.livestock.join(", ")} • Saldo: Rp ${farmer.walletBalance.toLocaleString("id-ID")}</div>
+            </div>
+            <span aria-hidden="true">&rarr;</span>
+          </div>
+        `).join("");
+      }
+    }
+
+    function loginAsSeller(sellerId) {
+      DataManager.setCurrentUser(sellerId, "seller");
+      window.location.href = "seller/dashboard.html";
+    }
+
+    function loginAsFarmer(farmerId) {
+      DataManager.setCurrentUser(farmerId, "farmer");
+      window.location.href = "farmer/dashboard.html";
+    }
+
+    function goBackToLanding() {
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>
